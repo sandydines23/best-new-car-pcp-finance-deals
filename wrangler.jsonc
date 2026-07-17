@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "best-new-car-pcp-finance-deals",
+  "compatibility_date": "2026-07-17",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "bestnewcarpcpfinancedeals.com"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
